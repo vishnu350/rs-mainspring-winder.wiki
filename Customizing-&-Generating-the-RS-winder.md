@@ -7,6 +7,8 @@ Steps to customizing your RS winder:
 6. Recompute the entire design by pressing CTRL+R, and check if the parts look alright.
 7. Click on each part and then export as STL files (winder, housing, bowl, plunger).
 
+By default, the design file sizing/dimensions are set to the "normal" range of mainspring winder. In order to obtain a "large" winder, please refer to the python generator [script](https://github.com/vishnu350/rs-mainspring-winder/blob/main/generate_stl.py) for the dimensions. The code is well commented.
+
 To automatically generate the STL files for the various different sizes of all the RS winder parts, clone the repo and execute the Python FreeCAD script using the following command:<br />
 `freecadcmd generate_stl.py`
 
