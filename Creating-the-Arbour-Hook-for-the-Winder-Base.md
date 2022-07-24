@@ -6,7 +6,7 @@ Making a new hook is very easy, take a standard staple and cut an "L" measuring 
 <img src="https://user-images.githubusercontent.com/5123344/179052749-f6b5e5b3-451b-4884-8316-856c5c28dde8.png" width=70%>
 </p>
 
-**However, for best results it is recommended to do this using the staple jig part**. Just place a staple in the jig and cut it with a pair of microcutters, which allows you to cut very close to the jig.
+**However, for best results it is recommended to do this using the staple jig part**. Just place a staple in the jig and cut it with a pair of microcutters, which allows you to cut very close to the jig. Instructional video link [here](https://youtu.be/EZvd_MKBOUQ).
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/5123344/180644725-f36d4a4d-5ce7-42c4-9e9e-55e48242538f.jpg" width=40%>
