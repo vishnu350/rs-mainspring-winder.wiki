@@ -7,4 +7,6 @@ Step by step instructions (or just watch a [video](https://youtu.be/EZvd_MKBOUQ)
 6. Once done, **unwind** by twisting in the reverse direction until there is **no more backpressure** from the mainspring. **The anchor should naturally unlatch**, allowing you to easily take off the winder base part. If the mainspring is still latched, then gently unwind a little bit more.
 7. Next, place the housing barrel inside the setter bowl recess and press it. The mainspring will now be extruded by a small amount.
 8. Fit the actual mainspring barrel into the extruded portion of the mainspring.
-9. Place the parts on a level surface, and press the plunger to slip the mainspring into the barrel. All done!
+9. Place the parts on a level surface, and press the plunger to slip the mainspring into the barrel.
+    - You may flip the setter bowl part and use it as a level surface for plunging the mainspring in safely.
+    - The setter bowl part can also be used to snap the barrel lid back on.
