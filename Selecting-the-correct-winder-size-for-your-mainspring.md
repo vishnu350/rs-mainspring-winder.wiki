@@ -1,6 +1,6 @@
-As a general rule of thumb for selecting the winder size, its diameter should be approximately 5%-6% smaller than the mainspring diameter. For example, select a 9.5mm winder to wind a 10mm mainspring (5% smaller than 10mm = 9.5mm). If the exact size is not available, then select the next closest size that is smaller than 9.5mm.
+As a general rule of thumb for selecting the winder size, its **diameter should be approximately 5%-6% smaller than the mainspring diameter**. For example, select a 9.5mm winder to wind a 10mm mainspring (5% smaller than 10mm = 9.5mm). If the exact size is not available, then select the next closest size that is smaller than 9.5mm.
 
-If you do not have an accurate way to perform size measurements, refer to the following online resources to find the mainspring **diameter** for your movement.
+If for whatever reason you do not have a caliper (you should!) or an accurate way to perform size measurements, please refer to the following online resources to find the mainspring diameter for your movement.
 - [WatchGuy Mainsprings](https://watchguy.co.uk/cgi-bin/mainsprings)
 - [Ranfft Watches](http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&2&2uswk)
 
