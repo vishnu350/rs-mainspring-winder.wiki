@@ -4,6 +4,11 @@ If you do not have an accurate way to perform size measurements, refer to the fo
 - [WatchGuy Mainsprings](https://watchguy.co.uk/cgi-bin/mainsprings)
 - [Ranfft Watches](http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&2&2uswk)
 
-Please exercise judgement before deciding to reuse an existing mainspring. For example, if you are restoring a vintage watch, there is a very high chance you may need to just replace it. Examples of bad/tired/set mainsprings:
+Please exercise judgement before deciding to reuse an existing mainspring. For example, if you are restoring a vintage watch, there is a chance it may be in bad shape and needs replacing. Examples of tired/set mainsprings:
+<p align="center">
+<img src="https://user-images.githubusercontent.com/5123344/189952587-2d7eb925-a9ac-4eae-960e-4f27a13a72ca.jpg" width=37%>
+<img src="https://user-images.githubusercontent.com/5123344/189953123-93f4c822-e9c3-4f62-82cd-8e9b706a5fd7.jpeg" width=26%>
+<img src="https://user-images.githubusercontent.com/5123344/189953159-6f14aba7-8aab-46a1-91a1-de04c643639d.png" width=35%>
+</p>
 
 Therefore, do consider replacing the mainspring with a new one if it is not possible to be serviced. You may use the provided online resources to determine all the parameters (height/thickness/length/diameter/etc) to purchase a new one from [CousinsUK via mainspring selection by size](https://www.cousinsuk.com/category/filter/mainsprings-by-size-watch-pocket).
