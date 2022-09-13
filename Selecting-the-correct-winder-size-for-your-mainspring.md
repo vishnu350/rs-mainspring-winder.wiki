@@ -2,7 +2,7 @@ As a general rule of thumb for selecting the winder size, its **diameter should 
 
 If for whatever reason you do not have a caliper (you should!) or an accurate way to perform size measurements, please refer to the following online resources to find the mainspring diameter for your movement.
 - [WatchGuy Mainsprings](https://watchguy.co.uk/cgi-bin/mainsprings)
-- [Ranfft Watches Movement Archieve](http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&2&2uswk)
+- [Ranfft Watches Movement Archive](http://www.ranfft.de/cgi-bin/bidfun-db.cgi?10&ranfft&2&2uswk)
 
 Please exercise judgement before deciding to reuse an existing mainspring. For example, if you are restoring a vintage watch, there is a chance it may be in bad shape and needs replacing. Examples of tired/set mainsprings:
 <p align="center">
