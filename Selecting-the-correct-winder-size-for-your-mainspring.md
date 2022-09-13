@@ -11,4 +11,4 @@ Please exercise judgement before deciding to reuse an existing mainspring. For e
 <img src="https://user-images.githubusercontent.com/5123344/189953159-6f14aba7-8aab-46a1-91a1-de04c643639d.png" width=35%>
 </p>
 
-Therefore, do consider replacing the mainspring with a new one if it is not possible to be serviced. You may use the provided online resources to determine all the parameters (height/thickness/length/diameter/etc) to purchase a new one from [CousinsUK via mainspring selection by size](https://www.cousinsuk.com/category/filter/mainsprings-by-size-watch-pocket).
+Therefore, do consider replacing the mainspring with a new one if it is not possible to be serviced. You can use the provided online resources to determine all the parameters (height/thickness/length/diameter/etc) to purchase a new one from [CousinsUK via mainspring selection by size](https://www.cousinsuk.com/category/filter/mainsprings-by-size-watch-pocket).
