@@ -1,5 +1,5 @@
 Steps to customizing your RS winder:
-1. Download and install [FreeCAD](https://freecadweb.org/downloads.php). It is an amazing piece of free and open-source software.
+1. Download and install [FreeCAD](https://freecadweb.org/downloads.php). It is an amazingly well made free and open-source software.
 2. Download the RS mainspring winder [FreeCAD project file](https://github.com/vishnu350/rs-mainspring-winder/blob/main/rs-winder.FCStd) and open it.
 3. Open up the parameter spreadsheet on the left pane by double clicking on it.
 4. Go through the parameter descriptions, and then tune the values to match your needs. You will need a caliper to measure your mainspring/barrel/etc dimensions.
