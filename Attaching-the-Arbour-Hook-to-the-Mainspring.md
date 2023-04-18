@@ -16,7 +16,7 @@ The diagram below shows an incorrect method (**hooking from the inside**). Doing
 <br />
 <br />
 
-Below is another incorrect method (**unhooked**), however this style may still work sometimes due to friction.
+Below is another incorrect method (**unhooked**), however this style may sometimes still work due to friction.
 <p align="left">
 <img src="https://user-images.githubusercontent.com/5123344/232873657-04fabc23-43fc-4242-8fc7-59f1ef417909.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
