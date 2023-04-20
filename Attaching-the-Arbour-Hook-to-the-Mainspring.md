@@ -43,7 +43,7 @@ The diagrams below show a small gap between the dowel pin and the mainspring, re
 <br />
 <br />
 
-The diagram below shows an incorrect hole selection, whereby the mainspring is placed in such a way that *g* is **very large**. This will cause the innermost coil to overcoil when wound, and may result in the mainspring eye section to break or deform.
+The diagram below shows an incorrect hole selection, whereby the mainspring is placed in such a way that *g* is **very large**. This will cause the innermost coil to overcoil when wound, and may cause damage to the mainspring.
 <p align="left">
 <img src="https://user-images.githubusercontent.com/5123344/233304385-15d35911-1c4a-4cbd-a7cc-6ca0229d3c06.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
