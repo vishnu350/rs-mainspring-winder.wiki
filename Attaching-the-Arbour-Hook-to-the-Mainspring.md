@@ -12,7 +12,7 @@ The following top view diagrams illustrate the different angles of latching the 
 <br />
 <br />
 
-The diagram below shows an incorrect method (**hooking from the inside**). Doing it this way may deform or break old vintage mainsprings.
+The diagram below shows an incorrect method (**hooking from the inside**). Doing it this way may damage your mainspring.
 <p align="left">
 <img src="https://user-images.githubusercontent.com/5123344/232873636-7605348c-3551-441b-bb64-82204dfba183.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
@@ -20,7 +20,7 @@ The diagram below shows an incorrect method (**hooking from the inside**). Doing
 <br />
 <br />
 
-Below is another incorrect method (**unhooked on the outside**). However this style may sometimes still work due to friction when the next coil of the spring is tightened.
+Below is another incorrect method (**unhooked on the outside**). However, this style may sometimes still work due to friction when the next coil of the mainspring is tightened.
 <p align="left">
 <img src="https://user-images.githubusercontent.com/5123344/232873657-04fabc23-43fc-4242-8fc7-59f1ef417909.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
