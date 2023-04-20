@@ -1,4 +1,4 @@
-## Hook Latching Styles
+## Arbour Hook Latching Styles
 
 The following top view diagrams illustrate the different angles of latching the arbour hook (red) in relation to the mainspring (green). Both parts are placed on the winder base (light blue) with the dowel pin (grey) in the center. Please note that the diagrams are not to scale, and is instead intended to depict the arbour location and angle in a clearer way.
 
