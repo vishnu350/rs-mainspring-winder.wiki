@@ -12,7 +12,7 @@ The following top view diagrams illustrate the different angles of latching the 
 <br />
 <br />
 
-The diagram below shows an incorrect method (**hooking from the inside**). Doing it this way may damage your mainspring.
+The diagram below shows an incorrect method (**hooking from the inside**). This style may cause damage your mainspring while winding.
 <p align="left">
 <img src="https://user-images.githubusercontent.com/5123344/232873636-7605348c-3551-441b-bb64-82204dfba183.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
@@ -20,7 +20,7 @@ The diagram below shows an incorrect method (**hooking from the inside**). Doing
 <br />
 <br />
 
-Below is another incorrect method (**unhooked on the outside**). However, this style may sometimes still work due to friction when the next coil of the mainspring is tightened.
+Below is another incorrect method (**unhooked on the outside**). However, this style may still work sometimes due to friction when the next coil of the mainspring is tightened while winding.
 <p align="left">
 <img src="https://user-images.githubusercontent.com/5123344/232873657-04fabc23-43fc-4242-8fc7-59f1ef417909.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
@@ -35,7 +35,7 @@ As the winder base part is a "one size fits all" part, it comes with a selection
 
 The diagrams below show a small gap between the dowel pin and the mainspring, represented by the symbol *g*. The **mainspring point at the end of *g* is directly opposite the mainspring hole/eye**, which is roughly half the coil away (180° or 6 o'clock). Needless to say, the diagrams below are not to scale, and the mainspring must be in a resting or uncoiled state.
 
-**Recommended Method**: Place the mainspring in such a way that *g* is the **smallest**. This way the innermost coil will be prevented from overcoilling, and the staple will stop the second coil from pushing the innermost coil.
+**Recommended Method**: Place the mainspring in such a way that *g* is the **smallest**. This way the innermost coil will be prevented from overcoilling, and the staple pin will stop the second coil from pushing the innermost coil.
 <p align="left">
 <img src="https://user-images.githubusercontent.com/5123344/233304402-7a28da54-7fd3-423f-9d9c-5d840344b830.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884002-db063aa9-3fb4-4c1d-97e1-0b20511f023a.png" width=10%>
