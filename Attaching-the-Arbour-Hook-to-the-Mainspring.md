@@ -25,7 +25,8 @@ Below is another incorrect method (**unhooked**). However this style may sometim
 <img src="https://user-images.githubusercontent.com/5123344/232873657-04fabc23-43fc-4242-8fc7-59f1ef417909.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
 </p>
-
+<br />
+<br />
 
 
 ## Arbour Hook Hole Selection
