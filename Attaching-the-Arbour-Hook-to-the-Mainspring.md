@@ -1,6 +1,16 @@
+## Things to Note
+
+```diff
+- All diagrams shown below are NOT TO SCALE! All distances between parts are exaggerated.
+- Instead, the diagrams are intended to show the mainspring/arbour positioning in a clearer way.
+- The mainspring must be in a resting or uncoiled state, do not apply pressure.
+- Ignoring this guide will likely result in a damaged mainspring.
+```
+<br />
+
 ## Arbour Hook Latching Styles
 
-The following top view diagrams illustrate the different angles of latching the arbour hook (red) in relation to the mainspring (green). Both parts are placed on the winder base (light blue) with the dowel pin (grey) in the center. Please note that the diagrams are not to scale, and is instead intended to depict the arbour location and angle in a clearer way.
+The following top view diagrams illustrate the different angles of latching the arbour hook (red) in relation to the mainspring (green). Both parts are placed on the winder base (light blue) with the dowel pin (grey) in the center.
 
 **Recommended Style**: The correct method to latch the mainspring onto the arbour hook is shown below (**hooking from the outside**). The idea is that the next coil of the spring, when tightened, wedges the arbour hook firmly in place. The other methods do not allow this to occur.
 <p align="left">
@@ -31,9 +41,7 @@ Below is another incorrect method (**unhooked on the outside**). However, this s
 
 ## Arbour Hook Hole Selection
 
-As the winder base part is a "one size fits all" part, it comes with a selection of different holes for arbour hook placement, each with varying distances. **Choosing the wrong hole will damage your mainspring**, so careful attention must be paid to this issue.
-
-The diagrams below show a small gap between the dowel pin and the mainspring, represented by the symbol *g*. The **mainspring point at the end of *g* is directly opposite the mainspring hole/eye**, which is roughly half the coil away (180° or 6 o'clock). Needless to say, the diagrams below are not to scale, and the mainspring must be in a resting or uncoiled state.
+As the winder base part is a "one size fits all" part, it comes with a selection of different holes for arbour hook placement, each with varying distances. The diagrams below show a small gap between the dowel pin and the mainspring, represented by the symbol *g*. The **mainspring point at the end of *g* is directly opposite the mainspring hole/eye**, which is roughly half the coil away (180° or 6 o'clock).
 
 **Recommended Method**: Place the mainspring in such a way that *g* is the **smallest**. This way the innermost coil will be prevented from overcoilling, and the staple pin will stop the second coil from pushing the innermost coil.
 <p align="left">
