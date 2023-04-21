@@ -22,7 +22,7 @@ The following top view diagrams illustrate the different angles of latching the 
 <br />
 <br />
 
-The diagram below shows an incorrect method (**hooking from the inside**). This style may cause damage your mainspring while winding.
+The diagram below shows an incorrect method (**hooking from the inside**). This style may cause damage to the mainspring while winding.
 <p align="left">
 <img src="https://user-images.githubusercontent.com/5123344/232873636-7605348c-3551-441b-bb64-82204dfba183.png" width=25%>
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
