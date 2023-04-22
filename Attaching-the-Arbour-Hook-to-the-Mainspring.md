@@ -42,7 +42,7 @@ Below is another incorrect method (**unhooked on the outside**). However, this s
 
 ## Arbour Hook Hole Selection
 
-As the winder base part is a "one size fits all" part, it comes with a selection of different holes for arbour hook placement, each with varying distances. The diagrams below show a small gap between the dowel pin and the mainspring, represented by the symbol *g*. The **mainspring point at the end of *g* is directly opposite the mainspring hole/eye**, which is roughly half the coil away (180° or 6 o'clock).
+As the winder base part is a "one size fits all" part, it comes with a selection of different holes for arbour hook placement, each with varying distances. The diagrams below show a small gap between the dowel pin and the mainspring, represented by the symbol *g*. The **mainspring point at *g* is directly opposite the mainspring hole/eye**, which is roughly half the coil away (180° or 6 o'clock).
 
 **Recommended Method**: Place the mainspring in such a way that *g* is the **smallest**. This way the innermost coil will be prevented from overcoilling, and the staple pin will stop the second coil from pushing the innermost coil. Thus, the **mainspring will actually undercoil**, keeping it safe due to the reduced stress.
 <p align="left">
