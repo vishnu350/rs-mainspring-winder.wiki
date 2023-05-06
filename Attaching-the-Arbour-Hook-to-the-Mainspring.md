@@ -4,8 +4,6 @@
 - All diagrams shown below are NOT TO SCALE! All distances between parts are exaggerated.
 - The diagrams are intended to show the mainspring/arbour positioning in a clearer way.
 - The mainspring must be in a resting/uncoiled state during positioning, do not apply pressure.
-- Main idea is to "undercoil" the mainspring's inner loop, safely within its tension limits.
-- Ignoring this guide will likely result in a damaged mainspring!
 ```
 <br />
 
