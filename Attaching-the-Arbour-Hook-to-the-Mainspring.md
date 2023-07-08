@@ -2,6 +2,7 @@
 
 ```diff
 - The mainspring must be in a resting/uncoiled state during positioning, do not apply pressure.
+- Always use the stable jig to prepare the arbour hook correctly, use a thicker staple if needed for larger mainsprings.
 ```
 <br />
 
