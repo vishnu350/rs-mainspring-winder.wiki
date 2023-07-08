@@ -1,11 +1,3 @@
-## Things to Note
-
-```diff
-- The mainspring must be in a resting/uncoiled state during positioning, do not apply pressure.
-- Always use the stable jig to prepare the arbour hook correctly, use a thicker staple if needed for larger mainsprings.
-```
-<br />
-
 ## Arbour Hook Latching Styles
 
 The following top view diagrams illustrate the different angles of latching the arbour hook (red) in relation to the mainspring (green). Both parts are placed on the winder base (light blue) with the dowel pin (grey) in the center.
@@ -35,4 +27,13 @@ Below is another incorrect method (**unhooked on the outside**). However, this s
 <img src="https://user-images.githubusercontent.com/5123344/232884005-b1b10a1c-bf2c-4d16-a8ee-236c2b5edf8f.png" width=10%>
 </p>
 <br />
+<br />
+
+## Things to Note
+
+```diff
+- The mainspring must be in a resting/uncoiled state during positioning, do not apply pressure.
+- Always use the stable jig to prepare the arbour hook correctly.
+- If needed, use a thicker staple pin for larger mainsprings.
+```
 <br />
