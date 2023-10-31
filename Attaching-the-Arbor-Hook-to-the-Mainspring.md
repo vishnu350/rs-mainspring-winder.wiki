@@ -32,9 +32,9 @@ Below is another incorrect method (**unhooked on the outside**). However, this s
 ## Things to Note
 
 - The mainspring must be in a resting/uncoiled state during positioning, do not apply pressure.
-- The height of the staple pin is extremely important, it must be trimmed correctly to fit. Make sure the staple pin height is adjusted such that the hook aligns with the hole of the mainspring, so that it will catch properly while winding.
-- Always manually push the mainspring's tail end instead of forcibly winding it into the winder.
-- Always use the staple jig to prepare the arbor hook correctly.
+- The **height of the staple pin is extremely important**, it must be trimmed correctly to fit. Make sure the staple pin height is adjusted such that the hook aligns with the hole of the mainspring, so that it will catch properly while winding.
+- Always **manually push the mainspring's tail end** instead of forcibly winding it into the winder.
+- Always **use the staple jig** to help prepare the arbor hook correctly.
 - If needed, use a thicker staple pin for larger mainsprings.
 
 <br />
