@@ -13,5 +13,5 @@ Step by step instructions (or just watch a [video](https://youtu.be/EZvd_MKBOUQ)
 
 7. Carefully remove the staple with tweezers before placing the barrel into the setting bowl and pushing down with the plunger. The wound spring will be extruded out of the barrel by about 1/3 mm: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/1fa1f7ad-3fc7-4b25-b9fc-d7125184b0fa" width=37%> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/6face7ef-8f06-4a4f-9f54-08bda30f4dac" width=38%>
 
-8. Carefully fit the actual mainspring barrel into the extruded portion of the mainspring. Then place the parts on a level surface (you may flip the setter bowl part and use it for this purpose), and then press the plunger:
+8. Carefully fit the actual mainspring barrel into the extruded portion of the mainspring. Then place the parts on a level surface (you may flip the setter bowl part and use it for this purpose), and then plunge it home!
 <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/80e0ed73-431a-4b95-9a70-59fc9ac07a9d" width=37%>
