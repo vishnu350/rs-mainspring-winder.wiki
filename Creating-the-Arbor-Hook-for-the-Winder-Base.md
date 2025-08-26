@@ -12,3 +12,8 @@ Making a new hook is very easy, take a standard staple and cut an "L" measuring 
 <img src="https://user-images.githubusercontent.com/5123344/180644725-f36d4a4d-5ce7-42c4-9e9e-55e48242538f.jpg" width=40%>
 <img src="https://user-images.githubusercontent.com/5123344/180644726-4b6cc545-b32f-40f0-8123-0a0a55647a3e.jpg" width=47%>
 </p>
+
+**It is also recommended to sharpen the top portion of the staple pin**, because sometimes the mainspring hole may be too small for your staple pin to latch into. Serious watchmakers generally have such sharpening tools at their disposal (eg. a screwdriver sharpener), however the best tool for the job would be a **[fish hook sharpener](https://www.aliexpress.com/item/1005006607858844.html)**.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/d2b3b775-748b-47f1-be60-89a59aca80ff" width=60%>
+</p>
