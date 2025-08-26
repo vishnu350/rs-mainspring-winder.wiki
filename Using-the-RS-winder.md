@@ -2,7 +2,7 @@ Step by step instructions:
 1. Prepare all the parts needed: the winding barrel, the winding base, the plunger, the setting bowl, a staple pin cut into the shape of a hook, and the mainspring (Seiko NH35 in the example below):
     - The square plastic piece is the staple jig for cutting the staple down to size, however you may not really need it if you can comfortably eyeball the correct size.
     - You may need to sharpen the staple pin to match the mainspring hole, the best tool for the job would be a **[fish hook sharpener](https://www.aliexpress.com/item/1005006607858844.html)**.
-<br /> <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/a5e85fc5-2e1c-49c2-93cb-66e0d64366a6" width=37%>
+<br /> <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/a5e85fc5-2e1c-49c2-93cb-66e0d64366a6" width=45%>
 
 2. Place the mainspring into the staple pin on the winder base, or go from the inside out as recommended by user Yxoc from WRT ([link](https://www.watchrepairtalk.com/topic/19340-3d-printed-rs-mainspring-winder-project-for-hobbyists/?do=findComment&comment=233556)). Use tweezers to latch the arbor hook into the mainspring hole, make sure to follow the [recommended style](https://github.com/vishnu350/rs-mainspring-winder/wiki/Attaching-the-Arbour-Hook-to-the-Mainspring): <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/0e6712b3-3f2d-4253-b293-3b2b81bc9101" width=37%> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/a79648dd-a297-44d9-b277-c6d4469581d1" width=38%>
 
