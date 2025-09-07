@@ -6,15 +6,17 @@ Step by step instructions:
 
 2. Place the mainspring into the staple pin on the winder base, or go from the inside out as recommended by user Yxoc from WRT ([link](https://www.watchrepairtalk.com/topic/19340-3d-printed-rs-mainspring-winder-project-for-hobbyists/?do=findComment&comment=233556)). Use tweezers to latch the staple pin into the mainspring hole, make sure to follow the [recommended style](https://github.com/vishnu350/rs-mainspring-winder/wiki/Attaching-the-Arbor-Hook-to-the-Mainspring): <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/0e6712b3-3f2d-4253-b293-3b2b81bc9101" width=37%> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/a79648dd-a297-44d9-b277-c6d4469581d1" width=38%>
 
-3. Carefully put the housing barrel and winder parts together. Take care **not to wind in reverse** as this will unlatch the anchor: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/857978b0-816d-48cc-8bcf-ac80918eb4ce" width=37%>
+3. Carefully put the housing barrel and winder parts together. Take care **not to wind in reverse** as this will unlatch the staple pin: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/857978b0-816d-48cc-8bcf-ac80918eb4ce" width=37%>
 
 4. With the barrel and base held together, use slight finger pressure on the plunger. This helps keep the spring in a flat plane, as it feeds into the barrel and prevents it from getting tangled: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/ab8f2352-4899-4327-b03a-2140d4117604" width=37%>
 
 5. Wind the mainspring until the bridle approaches the winding aperture. Gently feed the initial bit in by hand, and then wind the remainder into the barrel: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/59d1be24-2f37-4e2e-8114-9af4614116ca" width=37%>
 
-6. Once done, carefully allow the base to **unwind** in the reverse direction until there is **no more backpressure** from the mainspring. **The anchor should naturally unlatch**, allowing you to easily take off the winder base part: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/503a3b6b-05e6-4174-b8a8-55bf989ea6f0" width=37%>
+6. Once done, carefully allow the base to **unwind** in the reverse direction until there is **no more backpressure** from the mainspring. After this, you can easily take off the winder base part: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/503a3b6b-05e6-4174-b8a8-55bf989ea6f0" width=37%>
 
 7. Carefully remove the staple pin with tweezers before placing the barrel into the setting bowl and pushing down with the plunger. The wound spring will be extruded out of the barrel by about 1/3 mm: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/1fa1f7ad-3fc7-4b25-b9fc-d7125184b0fa" width=37%> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/6face7ef-8f06-4a4f-9f54-08bda30f4dac" width=38%>
 
 8. Carefully fit the actual mainspring barrel into the extruded portion of the mainspring. Place the parts on a level surface, you may flip the setter bowl part and use it for this purpose. Then plunge it home!
 <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/80e0ed73-431a-4b95-9a70-59fc9ac07a9d" width=37%>
+
+Congratulations, you have successfully wound your mainspring!
