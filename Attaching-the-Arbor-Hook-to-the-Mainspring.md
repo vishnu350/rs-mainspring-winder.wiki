@@ -1,4 +1,4 @@
-## Arbor Hook Latching Styles
+## Arbor Hook (Staple Pin) Latching Styles
 
 The following top view diagrams illustrate the different angles of latching the arbor hook (red) in relation to the mainspring (green). Both parts are placed on the winder base (light blue) with the dowel pin (grey) in the center.
 
