@@ -19,5 +19,6 @@ Step by step instructions:
 8. Carefully fit the actual mainspring barrel into the extruded portion of the mainspring. Place the parts on a level surface, you may flip the setter bowl part and use it for this purpose. Then plunge it home!
 <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/80e0ed73-431a-4b95-9a70-59fc9ac07a9d" width=37%>
 
-If you skipped reading the above steps, then expect a future with very fiddly staple pins and mainspring explosions.
-If you read all the steps above carefully, then congratulations! You have successfully wound your watch mainspring!
+If you skipped reading the above steps, please go back and read them all properly. Or expect a future with very fiddly staple pins and mainspring explosions.
+
+If you read all the steps above carefully, then good luck and all the best to your watch mainspring winding adventure!
