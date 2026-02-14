@@ -24,11 +24,11 @@ Step by step instructions:
 
 10. Carefully place the watch mainspring barrel into the extruded portion of the mainspring. **You must ensure that the mainspring tail ends are also able to be properly placed in, and is not stuck halfway inside the winder barrel.** If it is stuck, then reinsert the winder base and return to Step 6.
 
-11. Place the parts on a level surface and plunge the mainspring home. You may flip the setter bowl part and use it for this purpose.
+11. Place the parts on a level surface and then plunge the mainspring home. You may flip the setter bowl part and use it for this purpose.
 <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/80e0ed73-431a-4b95-9a70-59fc9ac07a9d" width=37%>
 
 If you skipped reading the above steps, please go back and read them all properly. Or expect a future with very fiddly staple pins and mainspring explosions.
 
-If you read all the steps above carefully, then good luck and all the best to your watch mainspring winding adventure!
+Else, congrats on reading all the steps above carefully. Good luck and all the best to your watch mainspring winding adventure!
 
 *Thanks to WRT members [Yxoc](https://www.watchrepairtalk.com/profile/16681-yxoc/), [GPrideaux](https://www.watchrepairtalk.com/profile/19410-gprideaux/), [Novice](https://www.watchrepairtalk.com/profile/24170-novice/) for contributing content/images.*
