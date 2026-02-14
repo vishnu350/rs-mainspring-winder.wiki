@@ -12,11 +12,15 @@ Step by step instructions:
 
 5. Wind the mainspring until the bridle approaches the winding aperture. Gently feed the initial bit in by hand, and then wind the remainder into the barrel: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/59d1be24-2f37-4e2e-8114-9af4614116ca" width=37%>
 
-6. Once done, carefully allow the base to **unwind** in the reverse direction until there is **no more backpressure** from the mainspring. After this, you can easily take off the winder base part: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/503a3b6b-05e6-4174-b8a8-55bf989ea6f0" width=37%>
+6. Check all vertical slits of the winder if the mainspring tail end is jutting out, and use your tweezers to gently push it so you can wind back in it. See diagrams below for a better idea on how this looks like. DO NOT OPEN THE WINDER YET and DO NOT OVERWIND.
 
-7. Carefully remove the staple pin with tweezers before placing the barrel into the setting bowl and pushing down with the plunger. The wound spring will be extruded out of the barrel by about 1/3 mm: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/1fa1f7ad-3fc7-4b25-b9fc-d7125184b0fa" width=37%> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/6face7ef-8f06-4a4f-9f54-08bda30f4dac" width=38%>
+7. Be mindful to keep track of where the tail end(s) are located within the winder. Refer to the diagram below for the best way to position it. This may get complicated with automatic mainsprings, in which case try your best to position all tail ends as close as possible to the plunger teeth for best results.
 
-8. Carefully fit the actual mainspring barrel into the extruded portion of the mainspring. Place the parts on a level surface, you may flip the setter bowl part and use it for this purpose. Then plunge it home!
+8. Once done, carefully allow the base to **unwind** in the reverse direction until there is **no more backpressure** from the mainspring. After this, you can easily take off the winder base part: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/503a3b6b-05e6-4174-b8a8-55bf989ea6f0" width=37%>
+
+9. Carefully remove the staple pin with tweezers before placing the barrel into the setting bowl and pushing down with the plunger. The wound spring will be extruded out of the barrel by about 1/3 mm: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/1fa1f7ad-3fc7-4b25-b9fc-d7125184b0fa" width=37%> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/6face7ef-8f06-4a4f-9f54-08bda30f4dac" width=38%>
+
+10. Carefully fit the actual mainspring barrel into the extruded portion of the mainspring. You must ensure that the tail end(s) are also in and not stuck inside the winder! Place the parts on a level surface, you may flip the setter bowl part and use it for this purpose. Then plunge it home!
 <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/80e0ed73-431a-4b95-9a70-59fc9ac07a9d" width=37%>
 
 If you skipped reading the above steps, please go back and read them all properly. Or expect a future with very fiddly staple pins and mainspring explosions.
