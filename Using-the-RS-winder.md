@@ -22,7 +22,7 @@ Step by step instructions:
 
 9. Carefully remove the staple pin with tweezers before placing the barrel into the setting bowl and pushing down with the plunger. The wound spring will be extruded out of the barrel by about 1/3 mm: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/1fa1f7ad-3fc7-4b25-b9fc-d7125184b0fa" width=37%> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/6face7ef-8f06-4a4f-9f54-08bda30f4dac" width=38%>
 
-10. Carefully place the watch mainspring barrel into the extruded portion of the mainspring. **You must ensure that the mainspring tail ends are also able to be properly placed in, and is not stuck halfway inside the winder barrel.** If it is stuck, then reinsert the winder base and return to Step 6.
+10. Carefully place the watch mainspring barrel into the extruded portion of the mainspring. **You must ensure that the mainspring tail ends are also able to be properly placed in**, and is not stuck halfway inside the winder barrel. If it is stuck, then reinsert the winder base and return to Step 6.
 
 11. Place the parts on a level surface and then plunge the mainspring home. You may flip the setter bowl part and use it for this purpose.
 <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/80e0ed73-431a-4b95-9a70-59fc9ac07a9d" width=37%>
