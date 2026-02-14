@@ -13,6 +13,7 @@ Step by step instructions:
 5. Wind the mainspring until the bridle approaches the winding aperture. Gently feed the initial bit in by hand, and then wind the remainder into the barrel, but **do not overwind**: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/59d1be24-2f37-4e2e-8114-9af4614116ca" width=37%>
 
 6. Check all vertical slits of the winder if the mainspring tail end is jutting out, and use your tweezers to gently push it so you can wind back in it. See diagrams below for a better idea on how this looks like, but **do not open the winder yet**.
+<br /> <img src="https://github.com/user-attachments/assets/c74c6918-f132-45ce-acc4-230ad5c08426" width=37%>
 
 7. Be mindful to keep track of where the tail end(s) are located within the winder. Refer to the diagram below for the best way to position it. This may get complicated with automatic mainsprings, in which case try your best to position all tail ends as close as possible to the plunger teeth for best results.
 
