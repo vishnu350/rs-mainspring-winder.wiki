@@ -15,8 +15,8 @@ Step by step instructions:
 6. Check all vertical slits of the winder if the mainspring tail end is jutting out, and use your tweezers to gently push it so you can wind back in it. See diagrams below for a better idea on how this looks like, but **do not open the winder yet**.
 <br /> <img src="https://github.com/user-attachments/assets/c74c6918-f132-45ce-acc4-230ad5c08426" width=30%> <img src="https://github.com/user-attachments/assets/365cc7f9-60e4-4ca3-abc5-4205f8b623a0" width=28.3%>
 
-7. Be mindful to keep track of where the mainspring tail end is located within the winder. Refer to the clockwise/counter-clockwise diagrams below for the best way to position it. Green is the best position as it is closest to the plunger teeth, and red being the worst position as it is the farthest away.
-<br /> <img src="https://github.com/user-attachments/assets/d76b0352-bda1-4d66-aa97-01ae992a29af" width=30%> <img src="https://github.com/user-attachments/assets/0f68a81c-7b19-45f2-aa7f-06d9df28948e" width=30%>
+7. Be mindful to keep track of where the mainspring tail end is located within the winder. Refer to the clockwise/counter-clockwise diagrams below to understand the optimal way to position it for best results. Green is the optimal position as it is closest to the plunger teeth, and red being the worst position as it is the farthest away.
+<br /> <img src="https://github.com/user-attachments/assets/d76b0352-bda1-4d66-aa97-01ae992a29af" width=35%> <img src="https://github.com/user-attachments/assets/0f68a81c-7b19-45f2-aa7f-06d9df28948e" width=35%>
 
 8. Once done, carefully allow the base to **unwind** in the reverse direction until there is **no more backpressure** from the mainspring. After this, you can easily take off the winder base part: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/503a3b6b-05e6-4174-b8a8-55bf989ea6f0" width=37%>
 
@@ -28,3 +28,5 @@ Step by step instructions:
 If you skipped reading the above steps, please go back and read them all properly. Or expect a future with very fiddly staple pins and mainspring explosions.
 
 If you read all the steps above carefully, then good luck and all the best to your watch mainspring winding adventure!
+
+*Thanks to WRT members [Yxoc](https://www.watchrepairtalk.com/profile/16681-yxoc/), [GPrideaux](https://www.watchrepairtalk.com/profile/19410-gprideaux/), [Novice](https://www.watchrepairtalk.com/profile/24170-novice/) for contributing content/images.*
