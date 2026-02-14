@@ -18,11 +18,11 @@ Step by step instructions:
 7. Be mindful to keep track of where the mainspring tail end is located within the winder. Refer to the clockwise/counter-clockwise diagrams below to understand the best way to position it. Green is the optimal position as it is closest to the plunger teeth, and red being the worst position as it is the farthest away.
 <br /> <img src="https://github.com/user-attachments/assets/d76b0352-bda1-4d66-aa97-01ae992a29af" width=35%> <img src="https://github.com/user-attachments/assets/0f68a81c-7b19-45f2-aa7f-06d9df28948e" width=35%>
 
-8. Once done, carefully allow the base to **unwind** in the reverse direction until there is **no more backpressure** from the mainspring. After this, you can easily take off the winder base part: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/503a3b6b-05e6-4174-b8a8-55bf989ea6f0" width=37%>
+8. Once done, carefully allow the base to unwind in the reverse direction until there is no more backpressure from the mainspring. After this, you can easily take off the winder base part: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/503a3b6b-05e6-4174-b8a8-55bf989ea6f0" width=37%>
 
 9. Carefully remove the staple pin with tweezers before placing the barrel into the setting bowl and pushing down with the plunger. The wound spring will be extruded out of the barrel by about 1/3 mm: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/1fa1f7ad-3fc7-4b25-b9fc-d7125184b0fa" width=37%> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/6face7ef-8f06-4a4f-9f54-08bda30f4dac" width=38%>
 
-10. Carefully place the watch mainspring barrel into the extruded portion of the mainspring. **You must ensure that the mainspring tail ends are also able to be properly placed in**, and is not stuck halfway inside the winder barrel. If it is stuck, then reinsert the winder base and return to Step 6.
+10. Carefully place the watch mainspring barrel into the extruded portion of the mainspring. **You must ensure that the mainspring tail ends are also able to be properly placed in**, and is not stuck halfway inside the winder barrel. If it is stuck, then reinsert the winder base and return to step 6.
 
 11. Place the parts on a level surface and then plunge the mainspring home. You may flip the setter bowl part and use it for this purpose.
 <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/80e0ed73-431a-4b95-9a70-59fc9ac07a9d" width=37%>
