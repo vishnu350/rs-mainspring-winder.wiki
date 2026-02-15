@@ -10,9 +10,9 @@ Step by step instructions:
 
 4. With the barrel and base held together, use slight finger pressure on the plunger. This helps keep the spring in a flat plane, as it feeds into the barrel and prevents it from getting tangled: <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/ab8f2352-4899-4327-b03a-2140d4117604" width=37%>
 
-5. Wind the mainspring until the bridle approaches the winding aperture. Gently feed the initial bit in by hand, and then wind the remainder into the barrel. Once it is in, **do not overwind** as you could lose track of where the mainspring's tail end is located (see step 6 & 7). <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/59d1be24-2f37-4e2e-8114-9af4614116ca" width=37%>
+5. Wind the mainspring until the bridle approaches the winding aperture. Gently feed the initial bit in by hand, and then wind the remainder into the barrel. **Do not overwind**, as mainspring's tail end may be stuck (see step 6) or you could lose track of where it is (see step 7). <br /> <img src="https://github.com/vishnu350/rs-mainspring-winder/assets/5123344/59d1be24-2f37-4e2e-8114-9af4614116ca" width=37%>
 
-6. Check all vertical slits of the winder if the mainspring tail end is jutting out. If it is, use a flathead screwdriver or tweezers to gently push it so you can wind it back in. See diagrams below for a better idea on how this looks like, but **do not open the winder yet**.
+6. Check all vertical slits of the winder to see if the mainspring's tail end is jutting out. If it is, use a flathead screwdriver or tweezers to gently push it so you can wind it back in. See diagrams below for a better idea on how this looks like, but **do not open the winder yet**.
 <br /> <img src="https://github.com/user-attachments/assets/c74c6918-f132-45ce-acc4-230ad5c08426" width=30%> <img src="https://github.com/user-attachments/assets/365cc7f9-60e4-4ca3-abc5-4205f8b623a0" width=28.3%>
 
 7. Be mindful to keep track of where the mainspring tail end is located within the winder. Refer to the clockwise/counter-clockwise diagrams below to understand the best way to position it. Green is the optimal position as it is closest to the plunger teeth, and red being the worst position as it is the farthest away.
